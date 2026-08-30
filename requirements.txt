@@ -1,0 +1,13 @@
+﻿fastapi>=0.100.0
+uvicorn>=0.22.0
+pydantic>=2.0.0
+python-multipart>=0.0.6
+opencv-python>=4.8.0
+numpy>=1.24.0
+pillow>=10.0.0
+pycryptodome>=3.18.0
+pywin32>=306
+requests>=2.31.0
+onnxruntime>=1.15.0
+ddddocr>=1.4.11
+ultralytics>=8.0.0
